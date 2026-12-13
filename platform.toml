@@ -1,0 +1,13 @@
+[project]
+name = "dotflow-server"
+type = "web"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/dotflow-server"
+
+[release]
+strategy = "semver"
+changelog = "conventional"

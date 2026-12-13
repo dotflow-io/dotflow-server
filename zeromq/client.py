@@ -8,9 +8,9 @@
 import zmq
 from zmq import Context
 
-url = 'tcp://127.0.0.1:5555'
+url = "tcp://127.0.0.1:5555"
 
-ctx = Context.instance()
+ctx: Context = Context.instance()
 
 
 def sender() -> None:
