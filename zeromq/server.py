@@ -8,7 +8,7 @@ import asyncio
 import zmq
 from zmq.asyncio import Context, Poller
 
-url = 'tcp://127.0.0.1:5555'
+url = "tcp://127.0.0.1:5555"
 
 ctx = Context.instance()
 
@@ -24,7 +24,7 @@ async def receiver() -> None:
         if pull in dict(events):
             print("recving", events)
             msg = await pull.recv_multipart()
-            print('recvd', msg)
+            print("recvd", msg)
 
 
 async def main() -> None:
